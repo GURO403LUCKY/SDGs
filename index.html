@@ -1884,7 +1884,7 @@ unreclaim:function(){return tc(tilesOf('RECLAIM',function(t){return !bAt(t);}));
     return obj.w!==undefined ? foot(obj) : [[obj.x,obj.z]];
   }
   // 바람이 센 곳과 넓은 땅은 한정되어 있어요: 발전 시설마다 최대 개수
-  var CAPS = {offwind:{n:4, types:['OFFWIND'], ids:['offwind'], why:'바람이 센 바다 자리는 4곳뿐이에요.'},
+  var CAPS = {offwind:{n:2, types:['OFFWIND'], ids:['offwind'], why:'바람이 센 바다 자리는 2곳뿐이에요.'},
     wind:{n:2, types:['WIND'], ids:['wind'], why:'바람이 센 땅은 2곳뿐이에요.'},
     ridgeWind:{n:2, types:['RIDGE_WIND'], ids:['ridgeWind'], why:'산 위에 풍력을 세울 자리는 2곳뿐이에요.'},
     solar:{n:6, types:['SOLAR'], ids:['solar','solarPark'], why:'태양광 지붕을 올릴 주차장은 6곳까지예요.'},
@@ -3693,7 +3693,7 @@ unreclaim:function(){return tc(tilesOf('RECLAIM',function(t){return !bAt(t);}));
   /* 자동 진행: 차근차근 바꾸는 계획을 따라 해요 */
   const PLAN = [
     ['replant','t','CUT'],['greenAptAll','b','APT'],['greenTowerAll','b','TOWER'],
-    ...Array(4).fill(['offwind','sea']),...Array(2).fill(['ess','t','PLAIN']),['solarFarm','b','COAL'],
+    ...Array(2).fill(['offwind','sea']),...Array(2).fill(['ess','t','PLAIN']),['solarFarm','b','COAL'],
     ['river','t','CRIVER'],['greenFactoryAll','b','FACTORY'],['ecopark','t','LANDFILL'],['greenPort','b','PORT'],
     ['park','t','PARKING'],['park','t','PARKING'],['bike','road'],
     ...Array(2).fill(['greenJob','t','PLAIN']),['solarHouseAll','b','HOUSE'],['greenMall','b','MALL'],['greenMall','b','MALL']
